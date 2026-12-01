@@ -1,3 +1,3 @@
 # أوان
 
-سياسة الخصوصية لتطبيق «أوان»: https://yousef4358-lab.github.io/awan/privacy/
+سياسة الخصوصية لتطبيق «أوان»: https://awanapp-sa.github.io/privacy/
